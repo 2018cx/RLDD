@@ -73,3 +73,14 @@ Adjust the paths and hyperparameters in  ```train_1k/train.sh``` and ```train_1k
 cd train_1k
 sh train.sh
 ```
+
+## Citation
+
+```
+@article{cui2025rethinking,
+  title={Rethinking Long-tailed Dataset Distillation: A Uni-Level Framework with Unbiased Recovery and Relabeling},
+  author={Cui, Xiao and Qin, Yulei and Li, Xinyue and Zhou, Wengang and Li, Hongsheng and Li, Houqiang},
+  journal={arXiv preprint arXiv:2511.18858},
+  year={2025}
+}
+```
