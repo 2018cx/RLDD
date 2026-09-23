@@ -276,7 +276,7 @@ def main_worker(gpu, ngpus_per_node, args):
     ema_model = EMAMODEL(model)
     args.mode = "fkd_save"
     args.batch_size = args.batch_size // (args.gradient_accumulation_steps * ngpus_per_node)
-    aux_teacher =["resnet32"]
+    aux_teacher =["convnet"]
     args.aux_teacher = args.teacher_name = aux_teacher
     model_teacher = []
     for name in aux_teacher:
